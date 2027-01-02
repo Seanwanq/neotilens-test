@@ -1,3 +1,4 @@
 export function total(price, quantity) {
-  return quantity * price;
+  const full = quantity * price;
+  return quantity >= 10 ? full * 0.9 : full;
 }
